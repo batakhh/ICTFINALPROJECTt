@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jewelry Collection | Gothic Jewels</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Playfair:ital,wght@0,400;1,700&display=swap" rel="stylesheet"/>
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="goth.css" />
+
+  <!-- Favourites button style -->
+  <style>
+    .goth-fav-btn {
+      display: inline-block;
+      font-family: "UnifrakturCook", cursive;
+      font-size: 20px;
+      padding: 8px 20px;
+      color: #f4f4f4;
+      background: #1a1a1a;
+      border: 2px solid #b19cd9;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: 0.2s ease;
+    }
+
+    .goth-fav-btn:hover {
+      background: #2a2a2a;
+      color: #fff;
+      border-color: #d8c7ff;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-container">
+      <a href="ictproject.html" class="logo">
+        <span class="logo-icon">💎</span>
+        <div class="logo-text">Gothic<span>Jewels</span></div>
+      </a>
+
+      <nav>
+        <ul>
+          <li><a href="ictproject.html">Home</a></li>
+          <!-- Top Sellers → goes to Top Sellers section on HOME page -->
+          <li><a href="ictproject.html#products">Top Sellers</a></li>
+          <li><a href="jewelry.html" class="active">Jewelry</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-buttons">
+        <a href="loginpage.html" class="btn btn-secondary">Sign In</a>
+        <a href="cart.html" class="btn btn-primary">Cart 🛒</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Jewelry Section -->
+  <section class="products" id="products" style="padding-top: 140px;">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Full Collection</div>
+        <h2 class="section-title">Gothic Jewelry Gallery</h2>
+        <p class="section-desc">
+          Explore our expanded selection of rings, necklaces, chokers, and accessories crafted in true gothic style.
+        </p>
+
+        <div style="text-align:center; margin-top: 20px;">
+          <a href="favourites.html" class="goth-fav-btn">♥ Favourites</a>
+        </div>
+      </div>
+
+      <div class="product-grid">
+
+        <!-- 1. Black Rose Ring -->
+        <div class="product-card"
+          data-id="black-rose-ring"
+          data-title="Black Rose Ring"
+          data-price="2999"
+          data-img="https://i.pinimg.com/1200x/eb/55/38/eb55380e94a423767fc08a6dcafc813f.jpg"
+          data-desc="A dark rose centerpiece wrapped in silver thorns. A symbol of mystery and devotion.">
+
+          <button class="fav-btn">♡</button>
+
+          <div class="product-img">
+            <img src="https://i.pinimg.com/1200x/eb/55/38/eb55380e94a423767fc08a6dcafc813f.jpg" alt="Black Rose Ring">
+          </div>
+
+          <div class="product-info">
+            <div class="product-tag">BESTSELLER</div>
+            <h3 class="product-title">Black Rose Ring</h3>
+            <p class="product-desc">A dark rose centerpiece wrapped in silver thorns.</p>
+            <div class="product-footer">
+              <div class="product-price">Rs. 2,999</div>
+              <div class="rating">★★★★☆</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Skull Pendant -->
+        <div class="product-card"
+          data-id="skull-pendant"
+          data-title="Skull Pendant"
+          data-price="4999"
+          data-img="https://i.pinimg.com/1200x/b1/4b/3e/b14b3e34a1c18b48de1b5b082e797639.jpg"
+          data-desc="Antique silver skull with obsidian eyes. A bold statement of eternal strength.">
+
+          <button class="fav-btn">♡</button>
+
+          <div class="product-img">
+            <img src="https://i.pinimg.com/1200x/b1/4b/3e/b14b3e34a1c18b48de1b5b082e797639.jpg" alt="Skull Pendant">
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-title">Skull Pendant</h3>
+            <p class="product-desc">Antique silver skull with obsidian eyes.</p>
+            <div class="product-footer">
+              <div class="product-price">Rs. 4,999</div>
+              <div class="rating">★★★★☆</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Amethyst Choker -->
+        <div class="product-card"
+          data-id="amethyst-choker"
+          data-title="Amethyst Choker"
+          data-price="7999"
+          data-img="https://i.pinimg.com/1200x/2a/12/b7/2a12b77d30013d94dfcb149537b22499.jpg"
+          data-desc="Velvet choker with a deep amethyst gem that radiates mysticism and royal allure.">
+
+          <button class="fav-btn">♡</button>
+
+          <div class="product-img">
+            <img src="https://i.pinimg.com/1200x/2a/12/b7/2a12b77d30013d94dfcb149537b22499.jpg" alt="Amethyst Choker">
+          </div>
+
+          <div class="product-info">
+            <div class="product-tag">NEW</div>
+            <h3 class="product-title">Amethyst Choker</h3>
+            <p class="product-desc">Velvet choker with a royal amethyst gemstone.</p>
+            <div class="product-footer">
+              <div class="product-price">Rs. 7,999</div>
+              <div class="rating">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Crescent Moon Rings -->
+        <div class="product-card"
+          data-id="crescent-moon-rings"
+          data-title="Crescent Moon Rings"
+          data-price="5499"
+          data-img="https://i.pinimg.com/736x/10/5c/08/105c0815a13518625b29d8d82b7b1734.jpg"
+          data-desc="Crescent moon rings resting on dark hands, perfect for night souls.">
+
+          <button class="fav-btn">♡</button>
+
+          <div class="product-img">
+            <img src="https://i.pinimg.com/736x/10/5c/08/105c0815a13518625b29d8d82b7b1734.jpg" alt="Crescent Moon Rings">
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-title">Crescent Moon Rings</h3>
+            <p class="product-desc">Perfect for night-souled wanderers.</p>
+            <div class="product-footer">
+              <div class="product-price">Rs. 5,499</div>
+              <div class="rating">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Gothic Cross Pendant -->
+        <div class="product-card"
+          data-id="gothic-cross-pendant"
+          data-title="Gothic Cross Pendant"
+          data-price="6299"
+          data-img="https://i.pinimg.com/736x/d2/11/a1/d211a10292b0049c75ae548c5ba8b5b8.jpg"
+          data-desc="Ornate cross design with dark stones, inspired by cathedral architecture.">
+
+          <button class="fav-btn">♡</button>
+
+          <div class="product-img">
+            <img src="https://i.pinimg.com/736x/d2/11/a1/d211a10292b0049c75ae548c5ba8b5b8.jpg" alt="Gothic Cross Pendant">
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-title">Gothic Cross Pendant</h3>
+            <p class="product-desc">Inspired by shadowed cathedral halls.</p>
+            <div class="product-footer">
+              <div class="product-price">Rs. 6,299</div>
+              <div class="rating">★★★★☆</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Midnight Gem Necklace -->
+        <div class="product-card"
+          data-id="midnight-gem-necklace"
+          data-title="Midnight Gem Necklace"
+          data-price="3499"
+          data-img="https://i.pinimg.com/736x/3a/ca/98/3aca98c5c22a0bc0388221a25b09c1f7.jpg"
+          data-desc="A faceted dark stone set in silver, mirroring the glow of the night sky.">
+
+          <button class="fav-btn">♡</button>
+
+          <div class="product-img">
+            <img src="https://i.pinimg.com/736x/3a/ca/98/3aca98c5c22a0bc0388221a25b09c1f7.jpg" alt="Midnight Gem Necklace">
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-title">Midnight Gem Necklace</h3>
+            <p class="product-desc">Reflects the glow of the night sky.</p>
+            <div class="product-footer">
+              <div class="product-price">Rs. 3,499</div>
+              <div class="rating">★★★★☆</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Raven Claw Accessory -->
+        <div class="product-card"
+          data-id="raven-claw-accessory"
+          data-title="Raven Claw Accessory"
+          data-price="4299"
+          data-img="https://i.pinimg.com/736x/47/9f/16/479f169d2fc7223aa53af2dbfbcc9f2d.jpg"
+          data-desc="Intricate metalwork resembling a raven’s claw wrapped around your shirt.">
+
+          <button class="fav-btn">♡</button>
+
+          <div class="product-img">
+            <img src="https://i.pinimg.com/736x/47/9f/16/479f169d2fc7223aa53af2dbfbcc9f2d.jpg" alt="Raven Claw Accessory">
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-title">Raven Claw Accessory</h3>
+            <p class="product-desc">Metalwork shaped like a raven’s claw.</p>
+            <div class="product-footer">
+              <div class="product-price">Rs. 4,299</div>
+              <div class="rating">★★★☆☆</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Obsidian Teardrop Necklace -->
+        <div class="product-card"
+          data-id="obsidian-teardrop-necklace"
+          data-title="Obsidian Teardrop Necklace"
+          data-price="3799"
+          data-img="https://i.pinimg.com/736x/03/e0/79/03e0794badc400284c34be61e4412e59.jpg"
+          data-desc="Teardrop necklace with glossy obsidian stone for a dramatic gothic touch.">
+
+          <button class="fav-btn">♡</button>
+
+          <div class="product-img">
+            <img src="https://i.pinimg.com/736x/03/e0/79/03e0794badc400284c34be61e4412e59.jpg" alt="Obsidian Teardrop Necklace">
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-title">Obsidian Teardrop Necklace</h3>
+            <p class="product-desc">Glossy obsidian teardrop pendant.</p>
+            <div class="product-footer">
+              <div class="product-price">Rs. 3,799</div>
+              <div class="rating">★★★★★</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Royal Crest Necklace -->
+        <div class="product-card"
+          data-id="royal-crest-necklace"
+          data-title="Royal Crest Necklace"
+          data-price="8499"
+          data-img="https://i.pinimg.com/736x/50/2a/bd/502abd37d17f3d6f86222703d7ad460e.jpg"
+          data-desc="A regal crest pendant framed with subtle purple stones, designed for gothic royalty.">
+
+          <button class="fav-btn">♡</button>
+
+          <div class="product-img">
+            <img src="https://i.pinimg.com/736x/50/2a/bd/502abd37d17f3d6f86222703d7ad460e.jpg" alt="Royal Crest Necklace">
+          </div>
+
+          <div class="product-info">
+            <div class="product-tag">LIMITED</div>
+            <h3 class="product-title">Royal Crest Necklace</h3>
+            <p class="product-desc">For gothic royalty.</p>
+            <div class="product-footer">
+              <div class="product-price">Rs. 8,499</div>
+              <div class="rating">★★★★☆</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ADD TO CART MODAL -->
+  <div id="buyModal" class="goth-modal-backdrop d-none">
+    <div class="goth-modal">
+      <button type="button" class="goth-modal-close">&times;</button>
+      <h2 class="goth-modal-title">Add to Cart?</h2>
+
+      <p class="goth-modal-text" id="buyModalText"></p>
+
+      <div class="goth-modal-buttons">
+        <button type="button" id="confirmAddBtn" class="btn btn-primary">Yes, add it 🖤</button>
+        <button type="button" id="cancelAddBtn" class="btn btn-secondary">No, maybe later</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-content">
+
+        <div class="footer-column">
+          <h3>About Gothic Jewels</h3>
+          <p>Curators of gothic elegance. Every piece tells a story of shadow, beauty, and rebellion.</p>
+          <div class="social-links">
+            <a href="#">📘</a>
+            <a href="#">📸</a>
+            <a href="#">🐦</a>
+            <a href="#">📌</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="ictproject.html">Home</a></li>
+            <li><a href="#products">Jewelry</a></li>
+            <li><a href="cart.html">Cart</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Contact Us</h3>
+          <ul class="footer-links">
+            <li>📍 Gothic Jewels, I8 Markaz</li>
+            <li>📞 0300-8432707</li>
+            <li>✉️ gothicjewels@gmail.com</li>
+            <li>⏰ Mon–Sat: 11am – 9pm</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="copyright">
+        © 2025 Gothic Jewels. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ADD TO CART + FAVOURITES JS -->
+  <script>
+    function addToCart(product) {
+      let cartItems = JSON.parse(localStorage.getItem('cartItems') || '[]');
+      const existing = cartItems.find(item => item.id === product.id);
+
+      if (existing) {
+        existing.qty++;
+      } else {
+        cartItems.push({ ...product, qty: 1 });
+      }
+
+      localStorage.setItem('cartItems', JSON.stringify(cartItems));
+    }
+
+    function addToFavourites(product) {
+      let favs = JSON.parse(localStorage.getItem('favourites') || '[]');
+      if (!favs.some(item => item.id === product.id)) {
+        favs.push(product);
+        localStorage.setItem('favourites', JSON.stringify(favs));
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const cards = document.querySelectorAll('.product-card');
+      const modal = document.getElementById('buyModal');
+      const modalText = document.getElementById('buyModalText');
+      const confirm = document.getElementById('confirmAddBtn');
+      const cancel = document.getElementById('cancelAddBtn');
+
+      let selected = null;
+
+      function openModal(item) {
+        selected = item;
+        modalText.textContent = `Add "${item.title}" (Rs. ${item.price}) to your cart?`;
+        modal.classList.remove('d-none');
+      }
+
+      function closeModal() {
+        modal.classList.add('d-none');
+        selected = null;
+      }
+
+      cards.forEach(card => {
+        card.addEventListener('click', e => {
+          if (e.target.classList.contains('fav-btn')) return;
+
+          const item = {
+            id: card.dataset.id,
+            title: card.dataset.title,
+            price: parseInt(card.dataset.price),
+            img: card.dataset.img,
+            desc: card.dataset.desc
+          };
+
+          openModal(item);
+        });
+      });
+
+      confirm.addEventListener('click', () => {
+        if (selected) addToCart(selected);
+        closeModal();
+      });
+
+      cancel.addEventListener('click', closeModal);
+      document.querySelector('.goth-modal-close').addEventListener('click', closeModal);
+
+      // FAV BUTTONS
+      document.querySelectorAll('.fav-btn').forEach(btn => {
+        const card = btn.closest('.product-card');
+
+        const product = {
+          id: card.dataset.id,
+          title: card.dataset.title,
+          price: parseInt(card.dataset.price),
+          img: card.dataset.img,
+          desc: card.dataset.desc
+        };
+
+        btn.addEventListener('click', e => {
+          e.stopPropagation();
+          addToFavourites(product);
+          btn.classList.add('filled');
+          btn.textContent = '♥';
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
